@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing system: every screen edge uses gutter, every gap between controls uses gap -->
+    <dimen name="nofyti_gutter">@dimen/_14sdp</dimen>
+    <dimen name="nofyti_gutter_v">@dimen/_10sdp</dimen>
+    <dimen name="nofyti_gap">@dimen/_10sdp</dimen>
+    <dimen name="nofyti_gap_half">@dimen/_5sdp</dimen>
+    <!-- Control sizes -->
+    <dimen name="nofyti_control_h">@dimen/_44sdp</dimen>
+    <dimen name="nofyti_dropdown_offset">@dimen/_46sdp</dimen>
+    <dimen name="nofyti_icon_pad">@dimen/_11sdp</dimen>
+    <dimen name="nofyti_pill_pad">@dimen/_14sdp</dimen>
+    <dimen name="nofyti_card_h">@dimen/_60sdp</dimen>
+    <dimen name="nofyti_card_h_list">@dimen/_56sdp</dimen>
+    <dimen name="nofyti_play_h">@dimen/_80sdp</dimen>
+    <!-- Menu card internals -->
+    <dimen name="nofyti_chip">@dimen/_38sdp</dimen>
+    <dimen name="nofyti_chip_icon">@dimen/_22sdp</dimen>
+    <dimen name="nofyti_chip_radius">@dimen/_11sdp</dimen>
+    <dimen name="nofyti_card_pad">@dimen/_12sdp</dimen>
+    <dimen name="nofyti_text_gap">@dimen/_3sdp</dimen>
+    <dimen name="nofyti_title_size">@dimen/_13sdp</dimen>
+    <dimen name="nofyti_desc_size">@dimen/_10sdp</dimen>
+    <dimen name="nofyti_play_text">@dimen/_24sdp</dimen>
+    <!-- Depth -->
+    <dimen name="nofyti_elev">6dp</dimen>
+    <dimen name="nofyti_r_card">16dp</dimen>
+    <dimen name="nofyti_r_card_in">15dp</dimen>
+    <!-- Play button: 3 glow rings of 3dp around a 22dp body (Java + drawable share these) -->
+    <dimen name="nofyti_play_inset">9dp</dimen>
+    <dimen name="nofyti_play_radius">22dp</dimen>
+    <dimen name="nofyti_play_ring_1">31dp</dimen>
+    <dimen name="nofyti_play_ring_2">28dp</dimen>
+    <dimen name="nofyti_play_ring_3">25dp</dimen>
+</resources>

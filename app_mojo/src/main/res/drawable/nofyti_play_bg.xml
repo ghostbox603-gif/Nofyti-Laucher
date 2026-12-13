@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/nofyti_glow_outer" android:left="0dp" android:top="0dp" android:right="0dp" android:bottom="0dp"><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_ring_1" /><stroke android:width="3dp" android:color="#2639FF9A" /></shape></item>
+<item android:id="@+id/nofyti_glow_mid" android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp"><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_ring_2" /><stroke android:width="3dp" android:color="#4D39FF9A" /></shape></item>
+<item android:id="@+id/nofyti_glow_inner" android:left="6dp" android:top="6dp" android:right="6dp" android:bottom="6dp"><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_ring_3" /><stroke android:width="3dp" android:color="#8039FF9A" /></shape></item>
+<item android:left="@dimen/nofyti_play_inset" android:top="@dimen/nofyti_play_inset" android:right="@dimen/nofyti_play_inset" android:bottom="@dimen/nofyti_play_inset"><selector>
+<item android:state_pressed="true"><layer-list>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><gradient android:angle="270" android:startColor="#12C766" android:endColor="#008F47" /></shape></item>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><stroke android:width="1.5dp" android:color="#FFFFFFFF" /></shape></item>
+</layer-list></item>
+<item><layer-list>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><gradient android:angle="270" android:startColor="#4DFF9C" android:endColor="#00A850" /></shape></item>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><gradient android:angle="315" android:startColor="#661E90FF" android:endColor="#001E90FF" /></shape></item>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><gradient android:angle="90" android:startColor="#3300351A" android:centerColor="#0000351A" android:endColor="#0000351A" android:centerY="0.4" /></shape></item>
+<item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp"><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><gradient android:angle="270" android:startColor="#66FFFFFF" android:centerColor="#00FFFFFF" android:endColor="#00FFFFFF" android:centerY="0.5" /></shape></item>
+<item><shape android:shape="rectangle"><corners android:radius="@dimen/nofyti_play_radius" /><stroke android:width="1.5dp" android:color="#CCD9FFE9" /></shape></item>
+</layer-list></item></selector></item>
+</layer-list>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragment_menu_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/nofyti_scrim_gradient">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        android:paddingStart="@dimen/nofyti_gutter"
+        android:paddingEnd="@dimen/nofyti_gutter"
+        android:paddingTop="@dimen/nofyti_gap_half"
+        android:paddingBottom="@dimen/nofyti_gutter_v"
+        app:layout_constraintBottom_toTopOf="@id/mc_version_spinner"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/news_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_book"
+                android:text="@string/mcl_tab_wiki"
+                app:nofytiDesc="@string/nofyti_desc_wiki"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/social_media_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_social"
+                android:text="@string/mcl_button_social_media"
+                app:nofytiDesc="@string/nofyti_desc_social"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/news_button"
+                android:layout_marginTop="@dimen/nofyti_gap" />
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/custom_control_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_gamepad"
+                android:text="@string/mcl_option_customcontrol"
+                app:nofytiDesc="@string/nofyti_desc_controls"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/social_media_button"
+                android:layout_marginTop="@dimen/nofyti_gap" />
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/install_jar_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_jar"
+                android:text="@string/main_install_jar_file"
+                app:nofytiDesc="@string/nofyti_desc_jar"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/custom_control_button"
+                android:layout_marginTop="@dimen/nofyti_gap" />
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/share_logs_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_share"
+                android:text="@string/main_share_logs"
+                app:nofytiDesc="@string/nofyti_desc_logs"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/install_jar_button"
+                android:layout_marginTop="@dimen/nofyti_gap" />
+
+            <git.artdeell.mojo.NofytiMenuButton
+                android:id="@+id/open_files_button"
+                style="@style/Nofyti.Card"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/nofyti_card_h_list"
+                android:drawableStart="@drawable/nofyti_ic_folder"
+                android:text="@string/mcl_button_open_directory"
+                app:nofytiDesc="@string/nofyti_desc_files"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/share_logs_button"
+                android:layout_marginTop="@dimen/nofyti_gap" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <com.kdt.mcgui.mcVersionSpinner
+        android:id="@+id/mc_version_spinner"
+        style="@style/Nofyti.Pill"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/nofyti_control_h"
+        android:layout_marginStart="@dimen/nofyti_gutter"
+        android:layout_marginEnd="@dimen/nofyti_gap"
+        android:layout_marginBottom="@dimen/nofyti_gap"
+        android:drawableEnd="@drawable/nofyti_ic_chevron"
+        android:popupBackground="@drawable/nofyti_glass_popup"
+        android:textColor="@color/nofyti_text"
+        app:drawableEndPadding="@dimen/_1sdp"
+        app:drawableEndSize="@dimen/_16sdp"
+        app:drawableStartIntegerScaling="true"
+        app:drawableStartSize="@dimen/_26sdp"
+        app:layout_constraintBottom_toTopOf="@id/play_button"
+        app:layout_constraintEnd_toStartOf="@+id/edit_profile_button"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageButton
+        android:id="@+id/edit_profile_button"
+        style="@style/Nofyti.IconButton"
+        android:layout_width="@dimen/nofyti_control_h"
+        android:layout_height="@dimen/nofyti_control_h"
+        android:layout_marginEnd="@dimen/nofyti_gutter"
+        android:contentDescription="@string/nofyti_cd_edit"
+        android:src="@drawable/nofyti_ic_pencil"
+        app:layout_constraintBottom_toBottomOf="@+id/mc_version_spinner"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/mc_version_spinner" />
+
+    <git.artdeell.mojo.NofytiPlayButton
+        android:id="@+id/play_button"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/nofyti_play_h"
+        android:layout_marginStart="@dimen/nofyti_gutter"
+        android:layout_marginEnd="@dimen/nofyti_gutter"
+        android:layout_marginBottom="@dimen/nofyti_gutter_v"
+        android:text="@string/main_play"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

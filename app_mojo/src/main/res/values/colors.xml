@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="control_button_color">#4CC4C4C4</color>
+    <color name="control_button_pressed_color">#4D000000</color>
+
+    <color name="minebutton_color">#39FF9A</color>
+    <color name="minebutton_secondary">#2E4668</color>
+    <color name="background_app">#EB0B1526</color>
+    <color name="divider">@color/background_overlay</color>
+    <color name="background_overlay">#29FFFFFF</color>
+    <color name="background_status_bar">#F2091324</color>
+    <color name="background_bottom_bar">#F0091324</color>
+    <color name="icon_outline_color">#FFFFFF</color>
+
+    <color name="primary_text">#F2FBFF</color>
+    <color name="secondary_text">#BCD6F2</color>
+
+
+    <color name="nofyti_surface">#0B1526</color>
+    <color name="nofyti_surface_floating">#112340</color>
+    <color name="nofyti_control_normal">#8FB0D6</color>
+    <color name="nofyti_hint">#7F9BBF</color>
+</resources>

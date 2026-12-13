@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nofyti_scrim">#80181818</color>
+    <color name="nofyti_bar">#B3242424</color>
+    <color name="nofyti_bar_bottom">#B3232323</color>
+    <color name="nofyti_text">#F2FBFF</color>
+    <color name="nofyti_text_dim">#BCD6F2</color>
+    <color name="nofyti_accent">#39FF9A</color>
+    <color name="nofyti_accent_blue">#38A0FF</color>
+    <color name="nofyti_shadow">#99000814</color>
+</resources>

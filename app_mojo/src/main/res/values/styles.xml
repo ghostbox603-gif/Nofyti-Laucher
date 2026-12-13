@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light or not? -->
+    <style name="MojoLauncher" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@color/nofyti_surface</item>
+        <item name="android:navigationBarColor">@color/nofyti_surface</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="dialogCornerRadius">20dp</item>
+        <item name="colorPrimary">@color/nofyti_surface</item>
+        <item name="colorPrimaryDark">@color/nofyti_surface</item>
+        <item name="colorAccent">@color/minebutton_color</item>
+        <item name="colorControlActivated">@color/minebutton_color</item>
+        <item name="colorControlHighlight">#3339FF9A</item>
+        <item name="colorControlNormal">@color/nofyti_control_normal</item>
+        <item name="android:colorBackground">@color/nofyti_surface</item>
+        <item name="colorBackgroundFloating">@color/nofyti_surface_floating</item>
+        <item name="android:windowBackground">@drawable/nofyti_window_bg</item>
+        <item name="android:textColorPrimary">@color/primary_text</item>
+        <item name="android:textColorSecondary">@color/secondary_text</item>
+        <item name="android:textColorHint">@color/nofyti_hint</item>
+        <item name="android:textColorHighlight">#6639FF9A</item>
+        <item name="android:textColorLink">@color/minebutton_color</item>
+        <item name="alertDialogTheme">@style/Nofyti.AlertDialog</item>
+        <item name="spinnerStyle">@style/Nofyti.Spinner</item>
+        <item name="popupMenuStyle">@style/Nofyti.PopupMenu</item>
+        <item name="android:seekBarStyle">@style/MojoLauncher.SeekBar</item>
+        <item name="seekBarStyle">@style/MojoLauncher.SeekBar</item>
+        <item name="android:switchStyle">@style/MojoLauncher.Switch</item>
+        <item name="switchStyle">@style/MojoLauncher.Switch</item>
+        <item name="buttonStyle">@style/MojoLauncher.Button</item>
+        <item name="android:buttonStyleToggle">@style/MojoLauncher.Button.Toggle</item>
+    </style>
+
+    <style name="MojoLauncher.AppTheme" parent="MojoLauncher"/>
+
+    <style name="MojoLauncher.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressDrawable">@drawable/minepb_progress</item>
+        <item name="android:thumb">@drawable/nofyti_seek_thumb</item>
+        <item name="android:thumbOffset">0dp</item>
+        <item name="android:maxHeight">6dp</item>
+        <item name="android:minHeight">6dp</item>
+    </style>
+
+    <style name="MojoLauncher.Switch" parent="Widget.AppCompat.CompoundButton.Switch">
+        <item name="track">@drawable/nofyti_switch_track</item>
+        <item name="trackTint">@null</item>
+        <item name="thumbTint">@null</item>
+        <item name="android:thumb">@drawable/nofyti_switch_thumb</item>
+        <item name="switchMinWidth">44dp</item>
+    </style>
+
+    <style name="MojoLauncher.Button" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/button_flat</item>
+    </style>
+
+    <style name="MojoLauncher.Button.Toggle" parent="MojoLauncher.Button">
+        <item name="android:background">@drawable/button_flat_toggle</item>
+    </style>
+
+
+    <style name="Nofyti.AlertDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/nofyti_dialog_bg</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:colorBackground">@color/nofyti_surface_floating</item>
+        <item name="android:textColorPrimary">@color/primary_text</item>
+        <item name="android:textColorSecondary">@color/secondary_text</item>
+        <item name="colorAccent">@color/minebutton_color</item>
+        <item name="colorControlActivated">@color/minebutton_color</item>
+        <item name="colorControlNormal">@color/nofyti_control_normal</item>
+        <item name="buttonStyle">@style/MojoLauncher.Button</item>
+    </style>
+
+    <style name="Nofyti.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:popupBackground">@drawable/nofyti_glass_popup</item>
+    </style>
+
+    <style name="Nofyti.PopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/nofyti_glass_popup</item>
+    </style>
+
+    <style name="LauncherFragment_Divider">
+        <item name="android:layout_width">@dimen/padding_tiny</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+
+    <style name="LauncherMenuButton" parent="Widget.AppCompat.Button">
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+    </style>
+
+    <style name="LauncherMenuButton.Universal" parent="LauncherMenuButton">
+        <item name="android:layout_height">@dimen/_66sdp</item>
+    </style>
+
+    <style name="ThickDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/_1sdp</item>
+        <item name="android:background">?android:attr/listDivider</item>
+    </style>
+
+    <item name="dimension_tracker" type="id" />
+    <style name="DimensionTracker">
+        <item name="android:id">@id/dimension_tracker</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+</resources>

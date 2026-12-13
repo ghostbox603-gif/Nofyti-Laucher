@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nofyti_desc_wiki">Hướng dẫn &amp; tin tức</string>
+    <string name="nofyti_desc_social">Cộng đồng &amp; hỗ trợ</string>
+    <string name="nofyti_desc_controls">Tùy chỉnh phím cảm ứng</string>
+    <string name="nofyti_desc_jar">Chạy file cài đặt .jar</string>
+    <string name="nofyti_desc_logs">Gửi nhật ký để báo lỗi</string>
+    <string name="nofyti_desc_files">Mở thư mục dữ liệu game</string>
+    <string name="nofyti_cd_settings">Cài đặt</string>
+    <string name="nofyti_cd_edit">Chỉnh sửa hồ sơ</string>
+    <string name="nofyti_bg_title">Chọn hình nền</string>
+    <string name="nofyti_bg_name_1">Mặc định</string>
+    <string name="nofyti_bg_name_2">Lưỡi kiếm băng</string>
+    <string name="nofyti_bg_name_3">Katana đỏ thẫm</string>
+</resources>

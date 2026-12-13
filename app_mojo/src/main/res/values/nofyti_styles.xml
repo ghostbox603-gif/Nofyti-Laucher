@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Nofyti.Glass" parent="">
+        <item name="android:elevation">@dimen/nofyti_elev</item>
+        <item name="android:stateListAnimator">@animator/nofyti_press</item>
+        <item name="android:outlineSpotShadowColor" tools:targetApi="p">@color/nofyti_shadow</item>
+        <item name="android:outlineAmbientShadowColor" tools:targetApi="p">@color/nofyti_shadow</item>
+    </style>
+    <style name="Nofyti.Card" parent="Nofyti.Glass">
+        <item name="android:background">@drawable/nofyti_glass_card</item>
+    </style>
+    <style name="Nofyti.IconButton" parent="Nofyti.Glass">
+        <item name="android:background">@drawable/nofyti_glass_circle</item>
+        <item name="android:padding">@dimen/nofyti_icon_pad</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="Nofyti.Pill" parent="Nofyti.Glass">
+        <item name="android:background">@drawable/nofyti_glass_pill</item>
+        <item name="android:paddingStart">@dimen/nofyti_pill_pad</item>
+        <item name="android:paddingEnd">@dimen/nofyti_pill_pad</item>
+    </style>
+</resources>

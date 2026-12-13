@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nofyti_desc_wiki">Guides and news</string>
+    <string name="nofyti_desc_social">Community and support</string>
+    <string name="nofyti_desc_controls">Edit your touch layout</string>
+    <string name="nofyti_desc_jar">Run any .jar installer</string>
+    <string name="nofyti_desc_logs">Send logs to report bugs</string>
+    <string name="nofyti_desc_files">Browse game data folder</string>
+    <string name="nofyti_cd_settings">Settings</string>
+    <string name="nofyti_cd_edit">Edit profile</string>
+    <string name="nofyti_bg_title">Choose background</string>
+    <string name="nofyti_bg_name_1">Original</string>
+    <string name="nofyti_bg_name_2">Ice Blade</string>
+    <string name="nofyti_bg_name_3">Crimson Katana</string>
+</resources>
