@@ -45,7 +45,7 @@ public final class NofytiSfx {
     public static synchronized void init(Context context) {
         if (sPool != null) return;
         AudioAttributes attrs = new AudioAttributes.Builder()
-                .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
+                .setUsage(AudioAttributes.USAGE_GAME)
                 .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
                 .build();
         SoundPool pool = new SoundPool.Builder().setMaxStreams(4).setAudioAttributes(attrs).build();

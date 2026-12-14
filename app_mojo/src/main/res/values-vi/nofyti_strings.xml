@@ -12,4 +12,6 @@
     <string name="nofyti_bg_name_1">Mặc định</string>
     <string name="nofyti_bg_name_2">Lưỡi kiếm băng</string>
     <string name="nofyti_bg_name_3">Katana đỏ thẫm</string>
+    <string name="nofyti_pref_bg_title">Hình nền</string>
+    <string name="nofyti_pref_bg_summary">Chọn hình nền cho launcher</string>
 </resources>

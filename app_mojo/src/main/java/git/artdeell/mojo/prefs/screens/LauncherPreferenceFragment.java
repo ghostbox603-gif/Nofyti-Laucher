@@ -13,6 +13,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 
 import git.artdeell.mojo.LauncherActivity;
+import git.artdeell.mojo.NofytiBackgroundPicker;
 import git.artdeell.mojo.R;
 import git.artdeell.mojo.prefs.LauncherPreferences;
 
@@ -34,10 +35,20 @@ public class LauncherPreferenceFragment extends PreferenceFragmentCompat impleme
         mVisibilityUpdater = this::updateVisibility;
         addPreferencesFromResource(R.xml.pref_main);
         setupNotificationRequestPreference();
+        setupBackgroundPreference();
     }
 
     private void updateVisibility(){
         requirePreference("notification_permission_request").setVisible(!getLauncherActivity().checkForPermission(33, Manifest.permission.POST_NOTIFICATIONS));
+    }
+
+    private void setupBackgroundPreference() {
+        Preference backgroundPreference = findPreference("nofyti_background");
+        if(backgroundPreference == null) return;
+        backgroundPreference.setOnPreferenceClickListener(preference -> {
+            NofytiBackgroundPicker.show(requireContext());
+            return true;
+        });
     }
 
     private void setupNotificationRequestPreference() {

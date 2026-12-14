@@ -12,4 +12,6 @@
     <string name="nofyti_bg_name_1">Original</string>
     <string name="nofyti_bg_name_2">Ice Blade</string>
     <string name="nofyti_bg_name_3">Crimson Katana</string>
+    <string name="nofyti_pref_bg_title">Background</string>
+    <string name="nofyti_pref_bg_summary">Choose the launcher background</string>
 </resources>

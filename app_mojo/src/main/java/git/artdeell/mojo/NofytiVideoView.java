@@ -47,8 +47,6 @@ public class NofytiVideoView extends FrameLayout implements TextureView.SurfaceT
 
     private void startPlayer(SurfaceTexture texture) {
         releasePlayer();
-        PowerManager pm = (PowerManager) getContext().getSystemService(Context.POWER_SERVICE);
-        if (pm != null && pm.isPowerSaveMode()) return;
         try {
             mSurface = new Surface(texture);
             MediaPlayer mp = new MediaPlayer();
